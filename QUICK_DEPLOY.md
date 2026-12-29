@@ -56,20 +56,20 @@ NODE_ENV=production
 PORT=3001
 
 # Database (from your .env file)
-DATABASE_URL=postgresql://postgres:sepmIn-zohro7-pacqek@db.ydzikxftogcggykkoetu.supabase.co:5432/postgres
+DATABASE_URL=postgresql://postgres:YOUR_DB_PASSWORD@db.ydzikxftogcggykkoetu.supabase.co:5432/postgres
 
 # Supabase (from your .env file)
 SUPABASE_URL=https://ydzikxftogcggykkoetu.supabase.co
-SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlkemlreGZ0b2djZ2d5a2tvZXR1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjYwMjkxMjcsImV4cCI6MjA4MTYwNTEyN30.HohFPXMBQeKN29pQ9woR-yce0G3fHhRqSdPYXE2hqfs
-SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlkemlreGZ0b2djZ2d5a2tvZXR1Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2NjAyOTEyNywiZXhwIjoyMDgxNjA1MTI3fQ.y6pbt-v9o8LjkIrsJmPVy-WFl2JlQ4bGy32zDhxR82Q
+SUPABASE_ANON_KEY=your-supabase-anon-key
+SUPABASE_SERVICE_ROLE_KEY=your-supabase-service-role-key
 
 # CORS - Your Vercel Frontend
 FRONTEND_URL=https://no-limits-seven.vercel.app
 
 # JWT Secrets (GENERATED - USE THESE):
-JWT_SECRET=e06f98e764e3b8c9ee9afb2140be0a0fc15e58e75a90487231f03f7d1f1ef1b96bd74138f943b548ad16cbb5536f80cf79ed13aa749fc1120b2d6737f55045d9
+JWT_SECRET=your-jwt-secret
 JWT_EXPIRES_IN=7d
-JWT_REFRESH_SECRET=0534e1e3d068c21cb671223f5ac425696690f3f0b5710d4be8cc24e2922dde4778de608c3e681ea54e40b1c72d0b241d3e13e36c4469515e818e4386bad0cac7
+JWT_REFRESH_SECRET=your-jwt-refresh-secret
 JWT_REFRESH_EXPIRES_IN=30d
 ```
 
